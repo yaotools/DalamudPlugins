@@ -3,7 +3,7 @@
     "Author": "yaotools",
     "Name": "CollectMate",
     "InternalName": "CollectMate",
-    "AssemblyVersion": "0.0.1.4",
+    "AssemblyVersion": "0.0.1.5",
     "Description": "Gets the items missing from your lists by gathering, crafting, taking them out of retainers, buying from NPC shops and market boards, and more.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -23,6 +23,6 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/yaotools/DalamudPlugins/main/plugins/CollectMate/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/yaotools/DalamudPlugins/main/plugins/CollectMate/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/yaotools/DalamudPlugins/main/plugins/CollectMate/latest.zip",
-    "LastUpdate": 1797077223
+    "LastUpdate": 1797078523
   }
 ]
